@@ -1,0 +1,3 @@
+Pillow>=10.0
+svglib>=1.5.1
+reportlab>=4.0
